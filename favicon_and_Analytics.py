@@ -223,7 +223,7 @@ def main():
 
     parser = argparse.ArgumentParser(description="Deep Favicon & Multi-Analytics Tracker Extractor")
     parser.add_argument("-d", "--domain", required=True, help="Target domain (e.g. example.com)")
-    parser.add_argument("-org", "--org-name", default="",required=True, help="Organization name (for file labeling)")
+    parser.add_argument("-org", "--org-name", default="",required=False, help="Organization name (for file labeling)")
     args = parser.parse_args()
 
     org_label = args.org_name if args.org_name else args.domain
