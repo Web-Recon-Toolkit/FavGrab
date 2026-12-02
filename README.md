@@ -15,8 +15,8 @@ This script requires **Python 3.x**.
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Web-Recon-Toolkit/Favicon_Hash-Analytics_Finder.git
-   cd Favicon_Hash-Analytics_Finder
+   [git clone https://github.com/Web-Recon-Toolkit/Favicon_Hash-Analytics_Finder.git](https://github.com/Web-Recon-Toolkit/FavGrab.git)
+   cd FavGrab
    ```
 
 2. Install the required dependencies:
